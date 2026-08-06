@@ -1,0 +1,6 @@
+{
+  "name": "Markets",
+  "description": "Real-time market watch, trading platform, live charts, order book, and portfolio tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

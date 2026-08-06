@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #050505;
+    color: #e5e2e1;
+  }
+
+  .font-mono-data {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A2E39;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #434656;
+}
+
+/* Sparklines */
+.sparkline-up {
+  width: 60px;
+  height: 24px;
+  background: linear-gradient(to right, transparent, rgba(102, 218, 191, 0.15));
+  border-bottom: 2px solid #66dabf;
+  position: relative;
+  overflow: hidden;
+}
+.sparkline-up::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-image: linear-gradient(to right, transparent 50%, #66dabf 50%);
+  background-size: 4px 1px;
+  opacity: 0.35;
+}
+
+.sparkline-down {
+  width: 60px;
+  height: 24px;
+  background: linear-gradient(to right, transparent, rgba(255, 180, 171, 0.15));
+  border-bottom: 2px solid #ffb4ab;
+  position: relative;
+  overflow: hidden;
+}
+.sparkline-down::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-image: linear-gradient(to right, transparent 50%, #ffb4ab 50%);
+  background-size: 4px 1px;
+  opacity: 0.35;
+}
+
+/* Hide scrollbars for clean filter bar */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
